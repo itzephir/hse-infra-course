@@ -11,4 +11,4 @@ replicas:
 images:
   - name: relay
     newName: ghcr.io/itzephir/hse-infra-course
-    digest: sha256:b15fbcaabc7fbf50c77a84ef5492224dbd03ff576fae4797f81d95e5229e394a
+    digest: sha256:72d8cb04a322b9b27a2f7032bec0308d1b94fb8af7b0c8cfd0b512997a602ec5
