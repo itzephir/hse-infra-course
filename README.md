@@ -14,6 +14,9 @@
 | 4 | 20.10.2026 | Управление конфигурацией: Helm и Kustomize | [Лекция 4](lectures/04-application-configuration.md) |
 | 5 | 03.11.2026 | Хранение данных в Kubernetes: Volume, PV, PVC, CSI | [Лекция 5](lectures/05-kubernetes-storage.md) |
 | 6 | 10.11.2026 | GitOps и Argo CD | [Лекция 6](lectures/06-gitops.md) |
+| 7 | 17.11.2026 | Оркестрация процессов с помощью Argo Workflows | [Лекция 7](lectures/07-argo-workflows.md) |
+| 8 | 24.11.2026 | Безопасность платформы: доступ и управление секретами | [Лекция 8](lectures/08-platform-security.md) |
+| 9 | Не указана | Мониторинг инфраструктуры: Prometheus, PromQL и Grafana | [Лекция 9](lectures/09-infrastructure-monitoring.md) |
 
 ## Домашние задания
 
@@ -22,6 +25,8 @@
 | 2 | Развёртывание Kubernetes на bare metal | [Условие](hw/02/README.md) · [Решение](hw/02/solution.md) |
 | 3 | Изоляция команд в Kubernetes | [Условие](hw/03/README.md) · [Решение](hw/03/solution.md) |
 | 6 | Push- и pull-модели CD: лендинг, GHCR и Argo CD | [Условие](hw/06/README.md) · [Решение](hw/06/solution.md) |
+| 8 | Сравнение HashiCorp Vault и его аналогов | [Условие](hw/08/README.md) · [Решение](hw/08/solution.md) |
+| 9 | Мониторинг платформы личных заметок | [Условие](hw/09/README.md) · [Решение](hw/09/solution.md) |
 
 ## Структура
 
@@ -35,6 +40,9 @@ lectures/                 Конспекты лекций
   05-kubernetes-storage.md
   06-gitops.md
   06-gitops-in-class.md      Исходные заметки с занятия
+  07-argo-workflows.md
+  08-platform-security.md
+  09-infrastructure-monitoring.md
 hw/                       Домашние задания
   02/
     README.md             Условие задания
@@ -52,6 +60,12 @@ hw/                       Домашние задания
     workflows/            Примеры push-доставки GitHub Actions
     scripts/              Проверки контейнера, minikube, фиксация образа и push CD
     bootstrap/            Namespaces учебного стенда
+  08/
+    README.md             Условие сравнения Vault и аналогов
+    solution.md           Vault, OpenBao, Infisical и собственная секретница
+  09/
+    README.md             Условие проектирования мониторинга
+    solution.md           Метрики, алерты и дашборд журнала заметок
 ```
 
 Для каждого следующего задания создаётся каталог `hw/NN/`: условие хранится в `README.md`, готовое решение — в `solution.md`. Дополнительные файлы размещаются рядом с решением по мере необходимости.
