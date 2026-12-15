@@ -17,6 +17,7 @@
 | 7 | 17.11.2026 | Оркестрация процессов с помощью Argo Workflows | [Лекция 7](lectures/07-argo-workflows.md) |
 | 8 | 24.11.2026 | Безопасность платформы: доступ и управление секретами | [Лекция 8](lectures/08-platform-security.md) |
 | 9 | Не указана | Мониторинг инфраструктуры: Prometheus, PromQL и Grafana | [Лекция 9](lectures/09-infrastructure-monitoring.md) |
+| 10 | Не указана | Логирование и трассировка распределённых систем | [Лекция 10](lectures/10-logging-and-tracing.md) |
 
 ## Домашние задания
 
@@ -27,6 +28,7 @@
 | 6 | Push- и pull-модели CD: лендинг, GHCR и Argo CD | [Условие](hw/06/README.md) · [Решение](hw/06/solution.md) |
 | 8 | Сравнение HashiCorp Vault и его аналогов | [Условие](hw/08/README.md) · [Решение](hw/08/solution.md) |
 | 9 | Мониторинг платформы личных заметок | [Условие](hw/09/README.md) · [Решение](hw/09/solution.md) |
+| 10 | Сравнение хранилищ логов | [Условие](hw/10/README.md) · [Решение](hw/10/solution.md) |
 
 ## Структура
 
@@ -43,6 +45,7 @@ lectures/                 Конспекты лекций
   07-argo-workflows.md
   08-platform-security.md
   09-infrastructure-monitoring.md
+  10-logging-and-tracing.md
 hw/                       Домашние задания
   02/
     README.md             Условие задания
@@ -66,6 +69,10 @@ hw/                       Домашние задания
   09/
     README.md             Условие проектирования мониторинга
     solution.md           Метрики, алерты и дашборд журнала заметок
+  10/
+    README.md             Условие сравнения хранилищ логов
+    solution.md           Результаты замеров и сравнение
+    benchmark.py          Повторение теста в Docker
 ```
 
 Для каждого следующего задания создаётся каталог `hw/NN/`: условие хранится в `README.md`, готовое решение — в `solution.md`. Дополнительные файлы размещаются рядом с решением по мере необходимости.
