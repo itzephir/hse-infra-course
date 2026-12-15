@@ -6,5 +6,5 @@ spec:
   template:
     metadata:
       annotations:
-        relay/source-revision: "6cafef2a09c25298897c182bed01294cda6ad289"
-        relay/build-run: "https://github.com/itzephir/hse-infra-course/actions/runs/48044545068"
+        relay/source-revision: "679d8b2f2b1427499fc7e57750b81e56753f1730"
+        relay/build-run: "https://github.com/itzephir/hse-infra-course/actions/runs/49546264645"
