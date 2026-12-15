@@ -4,6 +4,10 @@
 
 Репозиторий: [itzephir/hse-infra-course](https://github.com/itzephir/hse-infra-course).
 
+## Итоговый проект
+
+[Платформа для itzephir.com и личных проектов](project/README.md) — архитектура k3s в Timeweb, заказ стенда через GitHub, выпуск релиза и диагностика сбоев.
+
 ## Лекции
 
 | № | Дата на слайдах | Тема | Конспект |
@@ -33,6 +37,7 @@
 ## Структура
 
 ```text
+project/README.md         Итоговый проект и сценарий защиты
 lectures/                 Конспекты лекций
   01-introduction.md
   02-kubernetes-basics.md
@@ -91,7 +96,7 @@ hw/                       Домашние задания
 
 ```bash
 git status
-git add README.md lectures/ hw/
+git add README.md lectures/ hw/ project/
 git commit -m "docs: update course materials"
 git push
 ```
